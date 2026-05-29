@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+}
+
+#main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.lives {
+    font-size: 4em;
+}
+
+#word-container {
+    font-size: 4em;
+}
+
+#alphabet-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    font-size: 2em;
+}
+
+#alphabet-container div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #a9a8a8;
+    height: 48px;
+    width: 48px;
+    margin: 8px;
+    cursor: pointer;
+}
+
+#alphabet-container div:hover {
+    background-color: rgb(200, 210, 210);
+}
+
+.correct {
+    color: #61c905;
+}
+
+.incorrect {
+    color: red;
+}
